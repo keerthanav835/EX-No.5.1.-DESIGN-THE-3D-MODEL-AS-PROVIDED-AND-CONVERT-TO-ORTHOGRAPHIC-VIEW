@@ -1,5 +1,5 @@
 # EX No.5.1.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
-## DATE:
+
 
 ## AIM: 
 To create orthographic view of given 3D model
@@ -11,31 +11,28 @@ To create orthographic view of given 3D model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
+1. Create a New Design: Open Autodesk Fusion 360 and select New Design. Click Create Sketch and select the XY plane. Set the units to millimetres (mm). Select the Line and Rectangle commands to prepare the basic outline of the component.
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
+2. Draw the Base Profile: Use the Line (L) command to draw the outer base profile according to the top view. Set the overall length to 176 mm and width to 110 mm. Create the rounded and inclined portions at both ends using the Line and Arc commands.
 
-### STEP-2:
-Select sketch option and choose create sketch
+3. Create the Rounded Corners: Select the Sketch Fillet command and apply a radius of R2 mm at the indicated outer corner. Make sure the curved edges are properly connected to the straight lines.
 
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
+4. Draw the Central Circular Profile: Select the Circle (C) command and draw concentric circles at the centre of the base. Apply the given diameters of Ø55 mm, Ø48 mm and Ø44 mm using Sketch Dimension (D). Keep all circles concentric.
 
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
+5. Draw the Mounting Holes: Use the Circle command to create the circular holes at the required positions around the base. Apply the indicated diameters of Ø20 mm, Ø12 mm and Ø10 mm. Position the holes symmetrically according to the given top view.
 
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
+6. Draw the Supporting Projections: Use the Line and Rectangle commands to draw the supporting extensions at the top and bottom of the central circular portion. Maintain the positions and shapes as shown in the drawing. Use the Sketch Dimension command to control their alignment.
 
-## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
+7. Apply Trim and Fillet Commands: Select the Trim (T) command and remove unwanted lines, overlapping circles and extra portions of the sketch. Use Sketch Fillet wherever required to create smooth curved edges. Check that the profiles are properly closed.
 
-## OUTPUT
+8. Apply All Dimensions: Select Sketch Dimension (D) and verify the dimensions according to the drawing. Apply the overall length of 176 mm, width of 110 mm, height of 65 mm, central diameters of Ø55 mm, Ø48 mm and Ø44 mm, hole diameters of Ø20 mm, Ø12 mm and Ø10 mm, and corner radius of R2 mm.
+
+9. Create the 3D Model: Click Finish Sketch and select the closed base profile. Use the Extrude (E) command to provide the required thickness to the base. Select the central circular profiles and supporting portions to create the raised cylindrical and mounting features according to the given isometric view.
+
+10. Complete and Save the Model: Use the Fillet, Extrude and Hole commands to complete the remaining features. Check the front, top, side and isometric views. Verify the dimensions and save the completed CAD model in Autodesk Fusion 360.
+
+## OUTPUT:
+<img width="1017" height="717" alt="Screenshot 2026-12-16 204952" src="https://github.com/user-attachments/assets/32bb6551-7d36-4467-9269-0bddc8499c56" />
 
 
 ## RESULT:
